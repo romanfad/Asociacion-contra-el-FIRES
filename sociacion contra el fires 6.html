@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Asociación FIRES/NORSE</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #2c2c2c;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 100px 20px;
+        }
+
+        h1 {
+            color: #2196f3;
+            font-size: 38px;
+        }
+
+        .subtitulo {
+            color: #cccccc;
+            font-size: 18px;
+            margin-top: 15px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .botones {
+            margin-top: 40px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button, .boton-link {
+            padding: 12px 25px;
+            margin: 10px;
+            font-size: 16px;
+            background-color: #2196f3;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        button:hover, .boton-link:hover {
+            transform: scale(1.08);
+            background-color: #1976d2;
+        }
+
+        .boton-donar-principal {
+            background-color: #1565c0;
+            font-size: 18px;
+            padding: 15px 30px;
+        }
+
+        section {
+            padding: 70px 20px;
+        }
+
+        .oscuro {
+            background-color: #1f1f1f;
+        }
+
+        h2 {
+            color: #2196f3;
+        }
+
+        p {
+            max-width: 800px;
+            margin: 15px auto;
+            line-height: 1.6;
+        }
+
+        footer {
+            padding: 60px 20px;
+            background-color: #111;
+        }
+
+        footer h2 {
+            color: #2196f3;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Asociación de afectados por el Síndrome FIRES/NORSE</h1>
+    <p class="subtitulo">
+        Unidos para apoyar la investigación, dar visibilidad y acompañar a las familias que luchan cada día contra esta enfermedad rara.
+    </p>
+
+    <div class="botones">
+        <a href="#quees" class="boton-link">Qué es FIRES</a>
+        <a href="#ayudar" class="boton-link">Cómo ayudar</a>
+        <a href="https://www.instagram.com/asociacionsindromedefiresnorse/" target="_blank" class="boton-link">Instagram</a>
+        <a href="https://www.facebook.com/groups/115157885832787?locale=es_ES" target="_blank" class="boton-link">Facebook</a>
+    </div>
+</header>
+
+<section id="quees" class="oscuro">
+    <h2>¿Qué es el Síndrome FIRES?</h2>
+    <p>
+        FIRES (Febrile Infection-Related Epilepsy Syndrome) es un síndrome neurológico extremadamente raro que provoca
+        crisis epilépticas graves y prolongadas en niños previamente sanos.
+    </p>
+    <p>
+        Aparece tras una infección leve, como fiebre común, pero puede desencadenar un estado epiléptico
+        difícil de controlar. Sus causas exactas aún se están investigando.
+    </p>
+    <p>
+        En muchos casos, los niños requieren hospitalización prolongada, cuidados intensivos y tratamientos especializados.
+        La enfermedad puede dejar secuelas neurológicas que requieren seguimiento constante.
+    </p>
+    <p>
+        FIRES forma parte del grupo NORSE (New-Onset Refractory Status Epilepticus),
+        condiciones que todavía se estudian y necesitan investigación urgente.
+    </p>
+    <p>
+        Apoyar la investigación y dar visibilidad es fundamental para mejorar tratamientos
+        y la calidad de vida de los afectados y sus familias.
+    </p>
+</section>
+
+<section id="ayudar">
+    <h2>Cómo puedes ayudar</h2>
+
+    <p>
+        Cada apoyo cuenta. Existen varias formas de colaborar:
+    </p>
+
+    <p>
+        💙 Realizando una donación para financiar la investigación médica.<br><br>
+        💙 Compartiendo información en redes sociales para dar visibilidad.<br><br>
+        💙 Participando en eventos solidarios.<br><br>
+        💙 Apoyando emocionalmente a las familias afectadas.<br><br>
+        💙 Colaborando como voluntario en iniciativas solidarias.
+    </p>
+
+    <p>
+        La investigación sobre enfermedades raras necesita recursos. 
+        Tu ayuda puede contribuir directamente a mejorar tratamientos 
+        y aumentar la esperanza de vida de los afectados.
+    </p>
+
+    <a href="#" id="donarBoton" class="boton-link boton-donar-principal">Donar ahora</a>
+</section>
+
+<footer>
+    <h2>Fuerza a todas las familias</h2>
+    <p>
+        Estamos con vosotros. No estáis solos.  
+        La investigación continúa y la esperanza sigue viva.  
+        Juntos podemos generar conciencia, apoyo y futuro.
+    </p>
+</footer>
+
+<!-- Script para el mensaje solo al pulsar "Donar ahora" -->
+<script>
+    document.getElementById("donarBoton").addEventListener("click", function(event) {
+        event.preventDefault(); // Evita que el enlace navegue a #
+        alert("⚠️ Todavía no disponemos de un número de Bizum. Muy pronto lo tendremos y la página será actualizada.");
+    });
+</script>
+
+</body>
+</html>
